@@ -43,8 +43,10 @@ export default [
             {text: '2022', url: 'https://github.com/Davvos11/AoC2022'},
             {text: '2023', url: 'https://github.com/Davvos11/AoC2023'},
             {text: '2024', url: 'https://github.com/Davvos11/aoc_2024'},
+            {text: '2025', url: 'https://github.com/Davvos11/aoc_2025'},
+            {text: '2026', url: 'https://github.com/Davvos11/aoc_2026'},
         ],
-        icons: ['', 'devicon-java-plain', 'devicon-python-plain', 'devicon-python-plain', 'devicon-rust-plain', 'devicon-rust-plain'],
+        icons: ['', 'devicon-java-plain', 'devicon-python-plain', 'devicon-python-plain', 'devicon-rust-plain', 'devicon-rust-plain', 'devicon-rust-plain', 'devicon-haskell-plain'],
         iconsOnButtons: true
     },
     {
